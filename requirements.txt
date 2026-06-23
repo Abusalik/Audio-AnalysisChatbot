@@ -1,0 +1,5 @@
+flask>=3.0.0
+speechrecognition>=3.10.0
+pydub>=0.25.1
+nltk>=3.8.1
+werkzeug>=3.0.0
